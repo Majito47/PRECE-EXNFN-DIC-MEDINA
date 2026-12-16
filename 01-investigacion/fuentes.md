@@ -32,8 +32,6 @@ Investiga estrategias de prevención del ciberacoso y de comunicación entre la 
   La prevención funciona mejor cuando la escuela fija reglas claras de uso de celulares, las acuerda con las familias y capacita al personal. También ayuda tener un protocolo conocido por todos. 
 
 
-.
 
-A
 
 
