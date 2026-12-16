@@ -1,11 +1,15 @@
 # Fuentes de investigación (Perplexity)
 
-**Enlace compartido del hilo de Perplexity:**
-https://www.perplexity.ai/session/474154f6-863d-439b-9aaa-fecf6730576a
+**Enlace compartido del hilo de Perplexity:**https://www.perplexity.ai/session/474154f6-863d-439b-9aaa-fecf6730576a
+
 
 ## Búsqueda 1
-- **Pregunta que hice:**Investiga el marco normativo vigente sobre la convivencia escolar y el rol del preceptor en las escuelas secundarias de Argentina, específicamente en la provincia de Misiones. Analiza la Ley Nacional 26.892, la Ley Nacional 26.061 y la normativa provincial correspondiente. Explica qué responsabilidades tiene el preceptor ante situaciones de acoso y burlas entre estudiantes en grupos de mensajería, cómo debe intervenir y a quién debe derivar estas situaciones. Utiliza fuentes oficiales y verificables, incluyendo los enlaces correspondientes.
+- **Pregunta que hice:**
+investiga el marco normativo vigente sobre la convivencia escolar y el rol del preceptor en las escuelas secundarias de Argentina, específicamente en la provincia de Misiones. Analiza la Ley Nacional 26.892, la Ley Nacional 26.061 y la normativa provincial correspondiente
 - **Dato obtenido:**
+
+El preceptor no investiga ni sanciona. Su rol es detectar, resguardar a la víctima, informar de inmediato y por escrito al directivo, y acompañar. El directivo y el equipo de orientación activan el protocolo, y cuando hay indicios de delito se hace la denuncia. No encontré una norma pública de Misiones que enumere, punto por punto, las funciones del preceptor ante el ciberacoso. Lo que sigue combina las obligaciones generales de la normativa con lo que dicen las fuentes oficiales sobre quién debe actuar.
+
 Marco normativo
 Ley 26.892. Establece las bases para promover la convivencia y abordar la conflictividad social en instituciones educativas de todos los niveles y modalidades. Entre sus principios está la resolución no violenta de conflictos mediante el diálogo. Su art. 4 manda a cada jurisdicción a elaborar y revisar sus normas de convivencia. Texto oficial: 
 InfoLeg
@@ -26,34 +30,36 @@ Res. 257
 .
 
 Protocolo para la Prevención, Detección y Actuación ante Riesgos y Violencias Digitales: fue presentado en 2026 y fija una hoja de ruta para casos de grooming y ciberbullying escolar. Nota oficial: 
-misiones.gob.ar
+misiones.gob.a
+El preceptor no investiga ni sanciona. Su rol es detectar, resguardar a la víctima, informar de inmediato y por escrito al directivo, y acompañar. El directivo y el equipo de orientación activan el protocolo, y cuando hay indicios de delito se hace la denuncia. No encontré una norma pública de Misiones que enumere, punto por punto, las funciones del preceptor ante el ciberacoso. Lo que sigue combina las obligaciones generales de la normativa con lo que dicen las fuentes oficiales sobre quién debe actuar.
+
+Marco normativo
+Ley 26.892. Establece las bases para promover la convivencia y abordar la conflictividad social en instituciones educativas de todos los niveles y modalidades. Entre sus principios está la resolución no violenta de conflictos mediante el diálogo. Su art. 4 manda a cada jurisdicción a elaborar y revisar sus normas de convivencia. Texto oficial: 
+InfoLeg
+ y 
+SAIJ
 .
 
-Qué debe hacer el preceptor
-Informar de inmediato y por escrito al directivo. El decreto reglamentario dice que quien toma conocimiento de una situación de acoso debe hacerlo así. Esto incluye al preceptor.
+Ley 26.061. No la pude consultar en esta búsqueda, así que lo que sigue sale de mi conocimiento previo. Es la ley de protección integral de niños, niñas y adolescentes. Su art. 30 obliga a los miembros de establecimientos educativos y a todo agente público que conozca una vulneración de derechos a comunicarla a la autoridad local de protección de derechos. Conviene contrastar el artículo en InfoLeg.
 
-No resolverlo "puertas adentro". La directora de Políticas Estudiantiles, Emilia Lunge, afirmó en diciembre de 2026 que las escuelas no deben resolver estos casos internamente ni ocultarlos.
+Normativa de Misiones.
 
-Priorizar a la víctima. Lunge indicó que la primera medida es resguardarla y que acceda a las terapias correspondientes. El protocolo provincial exige medidas para protegerla y asegurar sus espacios de encuentro.
+Ley VI-N° 250 y su decreto reglamentario (BO N° 15430, 15/07/2021): crea el Plan Integral para abordar, prevenir y erradicar el acoso contra niños, niñas y adolescentes. Incluye el acoso por medios telemáticos: cyberbullying (acoso por redes o mensajes de texto entre pares) y sexting. Texto: 
+Boletín Oficial
+.
 
-Guardar discreción y confidencialidad. Es una de las garantías que el decreto exige a la escuela. En la práctica, conviene conservar capturas o evidencia de los mensajes sin reenviarlas ni difundirlas. Esto es una recomendación mía, no un texto citado.
+Resolución N° 257/2023 del Ministerio de Educación: aprueba los lineamientos para construir los Acuerdos de Convivencia Escolar. Texto: 
+Res. 257
+.
 
-No hacer sanciones ni mediaciones por su cuenta. El directivo verifica si hay intencionalidad, desequilibrio de poder, repetición y relación entre pares.
+Protocolo para la Prevención, Detección y Actuación ante Riesgos y Violencias Digitales: fue presentado en 2026 y fija una hoja de ruta para casos de grooming y ciberbullying escolar. Nota oficial: 
+misiones.gob.a
 
-A quién se deriva
-Directivo: es el primer destinatario. Verifica la situación y activa el protocolo, que incluye avisar a las familias de la víctima y de los agresores.
-
-Equipo de Orientación Escolar: el directivo, el docente a cargo o este equipo elaboran un informe de lo actuado. El informe sugiere medidas que deben ser socioeducativas y formativas, no solo sancionatorias.
-
-Denuncia, si hay delito: cuando el hecho constituye un delito, hay que denunciar. Según el protocolo de violencia digital, la denuncia puede hacerla un directivo, docente o preceptor, cualquier adulto de referencia o los familiares de la víctima. Dispara respuestas judiciales y de salud.
-
-Autoridades superiores y Salud Pública: el abordaje requiere trabajo conjunto entre Educación, Salud Pública y la Justicia.
-
-Para el texto completo del protocolo digital de 2026 y las funciones del preceptor, conviene pedir la resolución a la Dirección de Políticas Estudiantiles del Ministerio de Educación de Misiones. También conviene revisar el Acuerdo de Convivencia de la escuela.
 ## Búsqueda 2
 - **Pregunta que hice:**
--Investiga las situaciones de acoso, burlas y difusión de imágenes ofensivas en grupos de mensajería entre adolescentes de escuelas secundarias. Explica qué es el ciberacoso, cuáles son sus señales de alerta, qué consecuencias puede generar y cómo debe abordarse desde la institución educativa, especialmente desde el rol del preceptor. Utiliza fuentes confiables y proporciona sus enlaces. 
+ Investiga las situaciones de acoso, burlas y difusión de imágenes ofensivas en grupos de mensajería entre adolescentes de escuelas secundarias. Explica qué es el ciberacoso, cuáles son sus señales de alerta, qué consecuencias puede generar y cómo debe abordarse desde la institución educativa, especialmente desde el rol del preceptor. Utiliza fuentes confiables y proporciona sus enlaces.
 - **Dato obtenido:**
+
 El ciberacoso es el hostigamiento reiterado hacia una misma persona en entornos digitales. En un grupo de mensajería suele tomar la forma de burlas, exclusión o circulación de imágenes ofensivas. El preceptor ocupa un lugar clave para detectarlo, porque ve al grupo todos los días. Su tarea es observar, resguardar a la víctima y derivar. No le corresponde investigar ni sancionar.
 
 Qué es
@@ -101,12 +107,11 @@ Derivar. El directivo y el equipo de orientación activan el protocolo y avisan 
 
 No sancionar ni mediar por su cuenta, y acompañar luego a la víctima en su vida escolar cotidiana.
 
-Fuentes
 ## Búsqueda 3
 - **Pregunta que hice:**
-- Investiga estrategias de prevención del ciberacoso y de comunicación entre la escuela y las familias para promover el uso responsable de celulares, redes sociales y grupos de mensajería entre adolescentes. Propone acciones concretas y aplicables en una escuela secundaria, considerando el rol del preceptor, los docentes, el equipo directivo y las familias. Fundamenta las propuestas con fuentes confiables e incluye sus enlaces.
+Investiga estrategias de prevención del ciberacoso y de comunicación entre la escuela y las familias para promover el uso responsable de celulares, redes sociales y grupos de mensajería entre adolescentes. Propone acciones concretas y aplicables en una escuela secundaria, considerando el rol del preceptor, los docentes, el equipo directivo y las familias. Fundamenta las propuestas con fuentes confiables e incluye sus enlaces.
 - **Dato obtenido:**
-La prevención funciona mejor cuando la escuela fija reglas claras de uso de celulares, las acuerda con las familias y capacita al personal. También ayuda tener un protocolo conocido por todos. Lo que sigue son propuestas mías, cada una apoyada en documentos oficiales o de UNICEF. Muchas de esas fuentes son de otras jurisdicciones (CABA, Santa Fe, Córdoba, Chile), así que sirven de modelo y no son normas de Misiones.
+  La prevención funciona mejor cuando la escuela fija reglas claras de uso de celulares, las acuerda con las familias y capacita al personal. También ayuda tener un protocolo conocido por todos. Lo que sigue son propuestas mías, cada una apoyada en documentos oficiales o de UNICEF. Muchas de esas fuentes son de otras jurisdicciones (CABA, Santa Fe, Córdoba, Chile), así que sirven de modelo y no son normas de Misiones.
 
 Base para la escuela
 Acuerdos de convivencia digital. Misiones aprobó en 2023 la Resolución 257 con lineamientos para construir los Acuerdos de Convivencia Escolar . Santa Fe señala que los acuerdos comunitarios de convivencia digital fortalecen la prevención y el vínculo entre escuela, hogar y comunidad. Pautas de Santa Fe: Nota celulares.
@@ -173,4 +178,4 @@ Durante el año: una reunión cuatrimestral con las familias y talleres en el au
 
 Siempre: protocolo visible y canales de aviso conocidos por estudiantes y familias.
 
-Este calendario es una propuesta mía y se puede adaptar a la realidad de cada escuela.
+Este calendario es una propuesta mía y se puede adaptar a la realidad de cada
