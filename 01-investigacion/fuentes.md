@@ -2,7 +2,7 @@
 
 **Enlace compartido del hilo de Perplexity:**
 https://www.perplexity.ai/session/474154f6-863d-439b-9aaa-fecf6730576a
----
+
 
 ## Búsqueda 1
 - **Pregunta que hice:**Investiga el marco normativo vigente sobre la convivencia escolar y el rol del preceptor en las escuelas secundarias de Argentina, específicamente en la provincia de Misiones. Analiza la Ley Nacional 26.892, la Ley Nacional 26.061 y la normativa provincial correspondiente. Explica qué responsabilidades tiene el preceptor ante situaciones de acoso y burlas entre estudiantes en grupos de mensajería, cómo debe intervenir y a quién debe derivar estas situaciones. Utiliza fuentes oficiales y verificables, incluyendo los enlaces correspondientes.
